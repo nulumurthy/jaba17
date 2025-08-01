@@ -24,8 +24,9 @@ public class Average {
 			System.out.println("Average ::: "+avList.getAsDouble());
 		}else {
             System.out.println("List is empty, cannot calculate average.");
-
 		}
+		
+		System.out.println("Added to Git Repo Successfully !!!");
 	}
 	
 	
